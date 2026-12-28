@@ -1,20 +1,5 @@
-```
-Melissa@github
-----------------------
-OS: Developer Edition
-Host: MelissaOS
-Location: Ile de france, France
-Title: Student
-Editor: VS Code
-Languages: HTML | CSS | JavaScript | Mysql | Figma
-Learning: Python
-Uptime: Always coding ☕
-```
-
-## 💡 About
-
-A student with a passion for technology and design
-
-## 📫 Connect
-
-- 🐙 [GitHub](https://github.com/melissaids)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/melissaids/melissaids/gitascii/profiles/default/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/melissaids/melissaids/gitascii/profiles/default/light.svg">
+  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/melissaids/melissaids/gitascii/profiles/default/dark.svg" width="100%">
+</picture>
